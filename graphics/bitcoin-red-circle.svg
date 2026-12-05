@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generator: Adobe Illustrator 24.1.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+
+<svg
+   version="1.1"
+   id="Layer_1"
+   x="0px"
+   y="0px"
+   viewBox="0 0 788 788"
+   style="enable-background:new 0 0 788 788;"
+   xml:space="preserve"
+   sodipodi:docname="bitcoin-red-circle.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+   id="defs1" /><sodipodi:namedview
+   id="namedview1"
+   pagecolor="#ffffff"
+   bordercolor="#000000"
+   borderopacity="0.25"
+   inkscape:showpageshadow="2"
+   inkscape:pageopacity="0.0"
+   inkscape:pagecheckerboard="0"
+   inkscape:deskcolor="#d1d1d1"
+   inkscape:zoom="1.0190355"
+   inkscape:cx="393.50934"
+   inkscape:cy="394"
+   inkscape:window-width="1845"
+   inkscape:window-height="1011"
+   inkscape:window-x="0"
+   inkscape:window-y="0"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="Layer_1" />
+<style
+   type="text/css"
+   id="style1">
+	.st0{fill:#0AC18E;}
+	.st1{fill:#FFFFFF;}
+</style>
+<circle
+   class="st0"
+   cx="394"
+   cy="394"
+   r="394"
+   id="circle1"
+   style="fill:#e84a5f;fill-opacity:1" />
+<path
+   id="symbol_1_"
+   class="st1"
+   d="M 545.25408,298.41869 C 537.32682,249.99134 495.67975,229.30483 439.4254,224.36244 l 0.0465,-71.67125 -43.58497,-0.0132 -0.2869,71.40251 c -11.4475,-0.0684 -23.08529,-0.59918 -34.82658,-0.33041 l 0.18675,-71.01524 -43.58497,-0.0132 -0.0465,71.67125 c -9.46114,0.23873 -88.01958,0.0637 -88.01958,0.0637 l -0.0867,46.66468 c 0,0 32.19088,-0.66111 31.72517,-0.0585 17.77885,-0.0501 23.46758,10.30402 25.11846,19.09746 l 0.0106,196.46038 c -0.79621,5.47504 -4.11793,14.32525 -16.34328,14.46884 0.57755,0.56252 -31.70014,-0.0383 -31.70014,-0.0383 l -8.74155,52.17312 c 0,0 77.83067,0.19341 88.04128,0.2518 l -0.0532,72.49584 43.58497,0.0132 0.17839,-72.97992 c 11.90654,0.29041 23.54768,0.40889 34.9234,0.35545 l -0.17505,72.56761 43.58497,0.0132 0.0282,-72.39903 c 66.8856,0.97797 121.58916,-27.22364 128.1874,-90.28007 3.65548,-38.09826 -28.56724,-78.45153 -60.89837,-90.42808 25.11002,-12.82134 42.30457,-36.57271 38.5604,-74.41556 z M 484.1628,453.56441 c -7.41616,62.22516 -92.87019,47.97529 -122.34025,48.10057 l -0.74976,-96.15034 c 29.56687,-0.10024 123.0381,-8.4633 123.09001,48.04977 z M 465.49219,318.07398 c -5.20446,55.67013 -78.25619,43.38823 -102.82542,43.33488 l -0.77311,-87.27343 c 24.61598,0.27201 98.86947,-10.06568 103.59853,43.93855 z" />
+</svg>
