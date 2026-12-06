@@ -60,7 +60,7 @@ struct BlockTxPosition {
 
     // tx_offset is encoded in 3-byte big-endian integer.
     // This can hold up to 16,777,216, which is >4x the maximum 4 million block weight position
-    static constexpr uint32_t TX_OFFSET_SIZE{3};
+    static constexpr uint32_t TX_OFFSET_SIZE{4};
     static_assert(MAX_BLOCK_SERIALIZED_SIZE <= BigEndianFormatter<TX_OFFSET_SIZE>::MAX);
 
     SERIALIZE_METHODS(BlockTxPosition, obj)

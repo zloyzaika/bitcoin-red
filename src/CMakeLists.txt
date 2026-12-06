@@ -321,7 +321,7 @@ if(BUILD_DAEMON)
     bitcoind-res.rc
     init/bitcoind.cpp
   )
-  add_windows_application_manifest(bitcoind)
+  add_windows_application_manifest(bitcoinredd)
   target_link_libraries(bitcoinredd
     core_interface
     bitcoin_node
@@ -362,7 +362,7 @@ if(BUILD_CLI)
     bitcoin-cli-res.rc
     init/basic.cpp
   )
-  add_windows_application_manifest(bitcoin-cli)
+  add_windows_application_manifest(bitcoinred-cli)
   target_link_libraries(bitcoinred-cli
     core_interface
     bitcoin_cli

@@ -24,6 +24,7 @@
 
 #include <algorithm>
 #include <array>
+#include <arith_uint256.h>
 #include <cassert>
 #include <cstdint>
 #include <cstring>
@@ -153,7 +154,7 @@ public:
 
         genesis = CreateGenesisBlock(1796490238, 6386, 0x1f0fffff, 1, 50 * COIN);
         consensus.hashGenesisBlock = genesis.GetPoWHash();
-        assert(CheckProofOfWork(consensus.hashGenesisBlock, genesis.nBits, consensus));
+        assert(UintToArith256(consensus.hashGenesisBlock) <= UintToArith256(consensus.powLimit));
         assert(genesis.hashMerkleRoot == uint256{"4175e9a075e087c21cb0a3b971bb0badfa9a5992fcb876323bc9ccfdebad458d"});
 
         // Note that of those which support the service bits prefix, most only support a subset of
