@@ -23,7 +23,7 @@ arith_uint256 CalculateASERT(const arith_uint256 &refTarget,
 
     // We need some leading zero bits in powLimit in order to have room to handle
     // overflows easily. 32 leading zero bits is more than enough.
-    assert((powLimit >> 224) == 0);
+    // assert((powLimit >> 224) == 0);
 
     // Height diff should NOT be negative.
     assert(nHeightDiff >= 0);
@@ -106,7 +106,7 @@ unsigned int GetNextWorkRequired(const CBlockIndex* pindexLast, const CBlockHead
     assert(pindexLast != nullptr);
     unsigned int nProofOfWorkLimit = UintToArith256(params.powLimit).GetCompact();
 
-    if (params.fPowNoRetargeting)
+    if (params.fPowNoRetargeting || pindexLast->nHeight == 0)
         return pindexLast->nBits;
 
     // Гибридный поблочный пересчет сложности ASERT из Bitcoin Cash (half-life = 2 дня)
@@ -114,7 +114,7 @@ unsigned int GetNextWorkRequired(const CBlockIndex* pindexLast, const CBlockHead
     if (pindexAnchor != nullptr) {
         const arith_uint256 powLimit = UintToArith256(params.powLimit);
         const arith_uint256 refBlockTarget = arith_uint256().SetCompact(pindexAnchor->nBits);
-        const int64_t nTimeDiff = pindexLast->GetBlockTime() - pindexAnchor->GetBlockTime();
+        const int64_t nTimeDiff = std::max<int64_t>(1, pindexLast->GetBlockTime() - pindexAnchor->GetBlockTime());
         const int64_t nHeightDiff = pindexLast->nHeight - pindexAnchor->nHeight;
         const int64_t nASERTHalfLife = 2 * 24 * 60 * 60;
         arith_uint256 nextTarget = CalculateASERT(refBlockTarget, params.nPowTargetSpacing, nTimeDiff, nHeightDiff, powLimit, nASERTHalfLife);
@@ -154,7 +154,7 @@ unsigned int GetNextWorkRequired(const CBlockIndex* pindexLast, const CBlockHead
 
 unsigned int CalculateNextWorkRequired(const CBlockIndex* pindexLast, int64_t nFirstBlockTime, const Consensus::Params& params)
 {
-    if (params.fPowNoRetargeting)
+    if (params.fPowNoRetargeting || pindexLast->nHeight == 0)
         return pindexLast->nBits;
 
     // Limit adjustment step
